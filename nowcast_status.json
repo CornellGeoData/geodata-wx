@@ -1,0 +1,1 @@
+{"checked":"2026-12-06T17:40:59.930492Z","decision":"wait:run_active","degraded":false,"layers":[{"age_minutes":2.298841533333333,"expired":false,"id":"radar_refc","init":"2026-12-06T17:38:42Z"}],"official":false,"radar_valid_time":"2026-12-06T17:38:42Z","reason":null,"render_errors":[],"research":true}
